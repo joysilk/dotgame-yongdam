@@ -1,10 +1,12 @@
 # 달팽이 우체부
 
+**▶ 플레이하기: <https://joysilk.github.io/dotgame-yongdam/>**
+
+![게임 화면](docs/screenshot.png)
+
 달팽이 우체부가 해가 지기 전에 편지를 다 배달하는 한 화면짜리 도트 게임이다. 편지는 밀어서 우편함으로 옮긴다. 레벨은 3개이고, HTML + Canvas 2D + JavaScript ES modules로 만들었다. 외부 라이브러리, 빌드, 이미지·오디오 파일이 없다(효과음은 Web Audio로 합성한다).
 
 기획의 유일한 기준은 [GAME_DESIGN.md](GAME_DESIGN.md)이고, 작업 규칙은 [AGENTS.md](AGENTS.md)에 있다. 이 README와 기획서가 다르면 기획서가 맞다.
-
-배포: <https://joysilk.github.io/dotgame-yongdam/> (GitHub Pages)
 
 ## 실행
 
