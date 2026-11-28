@@ -4,7 +4,7 @@
 
 기획의 유일한 기준은 [GAME_DESIGN.md](GAME_DESIGN.md)이고, 작업 규칙은 [AGENTS.md](AGENTS.md)에 있다. 이 README와 기획서가 다르면 기획서가 맞다.
 
-배포: <https://seula0120-lab.github.io/dotgame-yongdam/> (GitHub Pages)
+배포: <https://joysilk.github.io/dotgame-yongdam/> (GitHub Pages)
 
 ## 실행
 
